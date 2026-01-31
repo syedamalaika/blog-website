@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Modern Pen | Personal Blog</title>
+    <meta name="description" content="A minimal personal blog showcasing stories on design, tech, and lifestyle.">
+    
+    <!-- Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <div class="container nav-content">
+            <a href="#" class="logo">THE.PEN</a>
+            <div class="nav-controls">
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="searchInput" placeholder="Search articles...">
+                </div>
+                <button class="theme-toggle" id="themeToggle" title="Toggle dark mode">
+                    <i class="fas fa-moon"></i>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <div class="container">
+            <h1>Thought Explorations.</h1>
+            <p>A space where I share my journey through design, development, and the digital lifestyle.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <div class="blog-grid" id="blogGrid">
+            <!-- Card 1 -->
+            <article class="blog-card" data-category="Design">
+                <img src="https://images.unsplash.com/photo-1586717791821-3f44a563dc4c?auto=format&fit=crop&q=80&w=800" alt="Minimalism in UI" class="card-img">
+                <div class="card-content">
+                    <span class="card-meta">Design & UI</span>
+                    <h2 class="card-title">The Power of Negative Space in UI Design</h2>
+                    <p class="card-excerpt">How whitespace can transform a cluttered interface into a premium, user-friendly experience.</p>
+                    <div class="card-footer">
+                        <span>Oct 12, 2023</span>
+                        <span>5 min read</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 2 -->
+            <article class="blog-card" data-category="Tech">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&q=80&w=800" alt="Web Development" class="card-img">
+                <div class="card-content">
+                    <span class="card-meta">Technology</span>
+                    <h2 class="card-title">Future of Web Development in 2024</h2>
+                    <p class="card-excerpt">Exploring the rise of AI-assisted coding and the evolution of frontend frameworks.</p>
+                    <div class="card-footer">
+                        <span>Oct 10, 2023</span>
+                        <span>8 min read</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 3 -->
+            <article class="blog-card" data-category="Lifestyle">
+                <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&q=80&w=800" alt="Work Life Balance" class="card-img">
+                <div class="card-content">
+                    <span class="card-meta">Lifestyle</span>
+                    <h2 class="card-title">Curing Burnout: A Developer's Perspective</h2>
+                    <p class="card-excerpt">Practical tips on maintaining mental health while staying productive in a fast-paced industry.</p>
+                    <div class="card-footer">
+                        <span>Oct 05, 2023</span>
+                        <span>6 min read</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 4 -->
+            <article class="blog-card" data-category="Tech">
+                <img src="https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&q=80&w=800" alt="Gadgets" class="card-img">
+                <div class="card-content">
+                    <span class="card-meta">Gadgets</span>
+                    <h2 class="card-title">Why Minimalist Desk Setups are the Way to Go</h2>
+                    <p class="card-excerpt">A breakdown of the best tools to maximize focus and minimize distractions on your workspace.</p>
+                    <div class="card-footer">
+                        <span>Sep 28, 2023</span>
+                        <span>4 min read</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 5 -->
+            <article class="blog-card" data-category="Design">
+                <img src="https://images.unsplash.com/photo-1550439062-609e1531270e?auto=format&fit=crop&q=80&w=800" alt="Typography" class="card-img">
+                <div class="card-content">
+                    <span class="card-meta">Typography</span>
+                    <h2 class="card-title">Choosing the Right Font for Your Personal Brand</h2>
+                    <p class="card-excerpt">Typography is personality. Learn how to pick a font that speaks your language without a word.</p>
+                    <div class="card-footer">
+                        <span>Sep 20, 2023</span>
+                        <span>7 min read</span>
+                    </div>
+                </div>
+            </article>
+
+            <!-- Card 6 -->
+            <article class="blog-card" data-category="Tech">
+                <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&q=80&w=800" alt="Coding" class="card-img">
+                <div class="card-content">
+                    <span class="card-meta">Development</span>
+                    <h2 class="card-title">Mastering CSS Grid: The Ultimate Layout Guide</h2>
+                    <p class="card-excerpt">Stop using floats and hacks. Learn the standard way to build complex layouts in minutes.</p>
+                    <div class="card-footer">
+                        <span>Sep 15, 2023</span>
+                        <span>12 min read</span>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 THE MODERN PEN. All thoughts are my own.</p>
+            <div style="margin-top: 1rem; display: flex; justify-items: center; justify-content: center; gap: 1rem;">
+                <a href="#" style="color:inherit;"><i class="fab fa-instagram"></i></a>
+                <a href="#" style="color:inherit;"><i class="fab fa-twitter"></i></a>
+                <a href="#" style="color:inherit;"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
